@@ -18,13 +18,30 @@ Welcome to the BOAMP.fr Tender Scraper! This actor extracts procurement notices 
 | Stat | Value |
 |------|-------|
 | **Version** | `0.0.1` |
-| **Last Update** | Nov 30, 2025 |
+| **Last Update** | Dec 1, 2025 |
 
 ---
 
 
 
 The scraper works directly with BOAMP search and detail endpoints. Point it to either a list search URL or a detail URL and the actor will handle pagination, field mapping, and `maxItems` limits automatically.
+
+
+## 💻 Integration Examples
+
+This repository includes example code showing how to integrate the `boamp-fr-scraper` actor into your projects.
+
+You can find example implementations in the [`examples/`](./examples) folder:
+- **TypeScript/JavaScript**: See [`examples/typescript/`](./examples/typescript) for a complete TypeScript example
+- **Python**: See [`examples/python/`](./examples/python) for a complete Python example
+
+Each example includes:
+- Ready-to-use code templates
+- Setup instructions
+- Documentation links
+
+---
+
 
 ## Use Cases
 
